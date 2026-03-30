@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Aula8",
+            "request": "launch",
+            "mainClass": "Aula8",
+            "projectName": "teste1_87c29814"
+        },
+        {
+            "type": "java",
             "name": "Aula7",
             "request": "launch",
             "mainClass": "Aula7",
